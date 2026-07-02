@@ -1,0 +1,6 @@
+{
+  "name": "Ragdoll Rumble 3D",
+  "description": "An action-packed 3D ragdoll combat game. Punch, kick, slide, climb, and throw objects with active joint animations and dynamic physical ragdoll mechanics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
